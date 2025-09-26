@@ -7,27 +7,51 @@
   <title>Library</title>
 </head>
 <body>
-  
-  <form action="#" method="post">
-     <section class="container">
-        <div>
-          <label for="title">Title</label>
-          <input type="text" name="title" id="title">
-        </div>
-        <div>
-          <label for="author">Author</label>
-          <input type="text" name="author" id="author">
-        </div>
-        <div>
-          <label for="pages">Pages</label>
-          <input type="text" name="pages" id="pages">
-        </div>
-        <div>
-          <label for="status">Status</label>
-          <input type="text" name="status" id="status">
-        </div>
-     </section>
-  </form>
+  <div class="header">
+      <img src="images/books.jpg" alt="books" height="100px" width="150px" >
+      <h1>My Library</h1>
+      <div class="log">
+          <h3>Log</h3>
+          <p><b>Total Books:</b> <span id="total">0</span></p>
+      </div>
+  </div>
+  <div class="main">
+      <button id="addBtn">+ Add Book</button>
+      <div id="cards">
+
+      </div>
+  </div>
+  <div id="hidden">
+    <div id="modal">
+        <h3>Add New Book</h3>
+        <span class='close'>&times;</span>
+        <form action="#" method="get">
+          <section class="container">
+              <div>
+                <label for="title">Title</label>
+                <input type="text" name="title" id="title">
+              </div>
+              <div>
+                <label for="author">Author</label>
+                <input type="text" name="author" id="author">
+              </div>
+              <div>
+                <label for="pages">Pages</label>
+                <input type="text" name="pages" id="pages">
+              </div>
+              <div>
+                <label for="status">Have you read it?</label>
+                <input type="checkbox" name="status" id="status">
+              </div>
+              <div>
+                <button type="submit" id="submitBtn" >Submit</button>
+              </div>
+          </section>
+      </form>
+    </div>
+      
+  </div>
+
 
   <script src="script.js"></script>
 </body>
